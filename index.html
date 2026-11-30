@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio Manhã Zero</title>
+<link rel="icon" href="icone.png">
+<style>
+  :root { --laranja: #F28C28; --tinta: #1E2A44; --fundo: #FFF8EF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--fundo); color: var(--tinta); line-height: 1.6; }
+  header { background: var(--laranja); color: #fff; padding: 48px 16px; text-align: center; }
+  header img { width: 120px; height: 120px; border-radius: 28px; border: 4px solid #fff; }
+  h1 { margin: 16px 0 4px; font-size: 2rem; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h2 { margin-top: 36px; }
+  .passos { display: grid; gap: 12px; padding: 0; list-style: none; }
+  .passos li { background: #fff; border-radius: 14px; padding: 16px 18px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  footer { text-align: center; padding: 24px 16px; font-size: .9rem; }
+  a { color: #B85C00; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icone.png" alt="Ícone do Estúdio Manhã Zero">
+  <h1>Estúdio Manhã Zero</h1>
+  <p>Vídeos animados de histórias, prontos para o TikTok.</p>
+</header>
+<main>
+  <p>O Estúdio Manhã Zero é uma ferramenta de produção de vídeos para criadores de conteúdo. A partir de um roteiro,
+    ele desenha as cenas em estilo cartoon, gera a narração e as legendas e monta um vídeo vertical. Quando o criador
+    autoriza, o vídeo é enviado para a caixa de entrada do TikTok dele, onde ele revisa, edita a legenda e decide se
+    publica.</p>
+
+  <h2>Como funciona</h2>
+  <ol class="passos">
+    <li><strong>1. Criação:</strong> o estúdio transforma um roteiro em um vídeo animado, no computador do próprio criador.</li>
+    <li><strong>2. Login com o TikTok:</strong> o criador conecta a própria conta pelo Login Kit do TikTok e escolhe o que autorizar.</li>
+    <li><strong>3. Envio para revisão:</strong> pela Content Posting API, o vídeo vai para a caixa de entrada do TikTok do criador. Nada é publicado sem a ação dele.</li>
+    <li><strong>4. Acompanhamento:</strong> se autorizado, o estúdio lê as estatísticas públicas dos vídeos do criador para mostrar o desempenho a ele.</li>
+  </ol>
+
+  <h2>Documentos</h2>
+  <p><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Política de Privacidade</a></p>
+</main>
+<footer>© 2026 Estúdio Manhã Zero</footer>
+</body>
+</html>
